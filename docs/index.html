@@ -14,157 +14,374 @@
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 </head>
 
-<body>
+<body id="top">
 
-    <!-- DISCLAIMER -->
-    <div class="disclaimer">
-        Disclaimer: This project is strictly for academic demonstration
-        only. It is not intended for medical, clinical, or diagnostic purposes.
-    </div>
+    <!-- NAVIGATION -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#top" class="brand">
+                Respiratory<span>AI</span>
+            </a>
+
+            <div class="nav-links">
+                <a href="#overview">Overview</a>
+                <a href="#process">Architecture</a>
+                <a href="#demonstration">Demonstration</a>
+                <a href="#technology">Technology</a>
+            </div>
+        </div>
+    </nav>
 
     <!-- HERO SECTION -->
     <header class="hero">
-        <div class="hero-content">
-            <p class="project-label">ARTIFICIAL INTELLIGENCE / DEEP LEARNING</p>
+        <div class="hero-content container">
 
-            <h1>Respiratory Anomalies Detection Using CNN</h1>
+            <div class="project-disclaimer">
+                <span>ACADEMIC PROJECT DISCLAIMER</span>
+                <p>
+                    Developed strictly for academic and educational demonstration.
+                    This prototype is not a medical device and must not be used for
+                    clinical diagnosis or treatment decisions.
+                </p>
+            </div>
 
-            <p>
-                AI-based Voice Infection Classification
-                Using Deep Learning
+            <p class="project-label">
+                ARTIFICIAL INTELLIGENCE · DEEP LEARNING · AUDIO CLASSIFICATION
             </p>
 
-            <a class="btn source-btn"
-               href="https://github.com/harshitha-urss/respiratoryanomalies-detection"
-               target="_blank"
-               rel="noopener noreferrer">
-                View Source Code
-            </a>
+            <h1>
+                Respiratory Anomalies Detection
+                <span>Using Convolutional Neural Networks</span>
+            </h1>
+
+            <p class="hero-description">
+                A deep learning research project exploring voice-based
+                respiratory anomaly classification through audio feature
+                extraction and Convolutional Neural Networks.
+            </p>
+
+            <div class="hero-actions">
+                <a class="btn"
+                   href="https://www.youtube.com/watch?v=DNJhLL7SVCo"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Watch Project Demo
+                </a>
+
+                <a class="btn btn-secondary"
+                   href="https://github.com/harshitha-urss/respiratoryanomalies-detection"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    View Source Repository
+                </a>
+            </div>
+
+            <div class="hero-meta">
+                <span>Research &amp; Engineering Project</span>
+                <span>Audio Feature Extraction</span>
+                <span>CNN-based Classification</span>
+            </div>
+
         </div>
     </header>
 
-    <!-- PROBLEM STATEMENT -->
-    <section>
-        <h2>Problem Statement</h2>
+    <!-- PROJECT OVERVIEW -->
+    <section id="overview">
+        <div class="container">
 
-        <p>
-            Early detection of respiratory infections is essential for preventing
-            serious health complications. Traditional diagnosis requires clinical
-            tests and hospital visits. This project demonstrates an AI-based system
-            that analyses recorded human speech to identify respiratory anomalies.
-        </p>
-    </section>
+            <p class="section-label">01 / PROJECT OVERVIEW</p>
 
-    <!-- DEMO VIDEO -->
-    <section>
-        <h2>Project Demonstration</h2>
+            <h2>Understanding the Project</h2>
 
-        <p>
-            Watch the demonstration of the respiratory anomaly classification system.
-        </p>
+            <p class="section-description">
+                This project demonstrates an AI-based approach to analysing
+                recorded voice samples for respiratory anomaly classification.
+                It combines audio signal processing and deep learning to
+                transform voice input into model predictions.
+            </p>
 
-        <div class="video-box">
-            <iframe
-                src="https://www.youtube.com/embed/DNJhLL7SVCo"
-                title="Respiratory Anomalies Detection Project Demonstration"
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowfullscreen>
-            </iframe>
+            <div class="overview-grid">
+
+                <div class="overview-card">
+                    <span class="card-number">01</span>
+                    <h3>Audio Processing</h3>
+                    <p>
+                        Recorded voice samples are processed to extract
+                        meaningful acoustic features.
+                    </p>
+                </div>
+
+                <div class="overview-card">
+                    <span class="card-number">02</span>
+                    <h3>Deep Learning</h3>
+                    <p>
+                        A Convolutional Neural Network analyses the
+                        extracted MFCC features.
+                    </p>
+                </div>
+
+                <div class="overview-card">
+                    <span class="card-number">03</span>
+                    <h3>Classification</h3>
+                    <p>
+                        The model produces Healthy or Infected
+                        classification outputs with probability scores.
+                    </p>
+                </div>
+
+            </div>
         </div>
     </section>
 
-    <!-- LIVE WEBSITE -->
-    <section>
-        <h2>Live Application</h2>
+    <!-- PROBLEM STATEMENT -->
+    <section class="section-alt">
+        <div class="container">
 
-        <p>
-            Explore the deployed application and its voice-based
-            respiratory anomaly classification interface.
-        </p>
+            <p class="section-label">02 / RESEARCH PROBLEM</p>
 
-        <a class="btn"
-           href="https://harshitha-urss.github.io/respiratoryanomalies-detection/index_app.html"
-           target="_blank"
-           rel="noopener noreferrer">
-            Open Live Application
-        </a>
+            <h2>Problem Statement</h2>
+
+            <p class="section-description">
+                Analysing respiratory conditions through audio signals is
+                an area of research in machine learning and healthcare
+                technology. This project explores how deep learning can
+                process recorded speech and classify acoustic patterns
+                into predefined categories.
+            </p>
+
+            <p class="section-description">
+                The objective is to demonstrate an end-to-end audio
+                classification workflow using feature extraction and
+                a CNN-based model.
+            </p>
+
+        </div>
+    </section>
+
+    <!-- SYSTEM DEMONSTRATION -->
+    <section id="demonstration">
+        <div class="container">
+
+            <p class="section-label">03 / SYSTEM DEMONSTRATION</p>
+
+            <h2>Project Demonstration</h2>
+
+            <p class="section-description">
+                Watch the recorded demonstration of the respiratory
+                anomaly classification system.
+            </p>
+
+            <div class="video-box">
+                <iframe
+                    src="https://www.youtube.com/embed/DNJhLL7SVCo"
+                    title="Respiratory Anomalies Detection Demonstration"
+                    loading="lazy"
+                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                    allowfullscreen>
+                </iframe>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- LIVE APPLICATION -->
+    <section class="section-alt">
+        <div class="container">
+
+            <p class="section-label">04 / INTERACTIVE APPLICATION</p>
+
+            <h2>Explore the Live Application</h2>
+
+            <p class="section-description">
+                Open the deployed interface to explore the voice-input
+                workflow and CNN-based classification output.
+            </p>
+
+            <a class="btn"
+               href="https://harshitha-urss.github.io/respiratoryanomalies-detection/index_app.html"
+               target="_blank"
+               rel="noopener noreferrer">
+                Launch Live Application
+            </a>
+
+        </div>
     </section>
 
     <!-- WORKING PROCESS -->
-    <section class="working-process">
-        <h2>Working Process</h2>
+    <section id="process" class="working-process">
+        <div class="container">
 
-        <p class="process-description">
-            A deep learning pipeline that processes recorded speech,
-            extracts relevant audio features and performs classification.
-        </p>
+            <p class="section-label">05 / MODEL WORKFLOW</p>
 
-        <div class="process-grid">
+            <h2>How the System Works</h2>
 
-            <div class="process-step">
-                <span class="step-number">01</span>
-                <h3>Audio Input</h3>
-                <p>User records a five-second voice sample.</p>
+            <p class="section-description">
+                A five-stage audio classification pipeline, from voice
+                recording and feature extraction to model prediction.
+            </p>
+
+            <div class="process-grid">
+
+                <div class="process-step">
+                    <span class="step-number">01</span>
+                    <h3>Audio Input</h3>
+                    <p>
+                        The user records a five-second voice sample
+                        through the application.
+                    </p>
+                </div>
+
+                <div class="process-step">
+                    <span class="step-number">02</span>
+                    <h3>Feature Extraction</h3>
+                    <p>
+                        Librosa extracts Mel-Frequency Cepstral
+                        Coefficients (MFCCs) from the audio.
+                    </p>
+                </div>
+
+                <div class="process-step">
+                    <span class="step-number">03</span>
+                    <h3>CNN Analysis</h3>
+                    <p>
+                        The extracted audio features are passed
+                        to the trained CNN model for analysis.
+                    </p>
+                </div>
+
+                <div class="process-step">
+                    <span class="step-number">04</span>
+                    <h3>Classification</h3>
+                    <p>
+                        The model generates a classification
+                        between the predefined Healthy and Infected classes.
+                    </p>
+                </div>
+
+                <div class="process-step">
+                    <span class="step-number">05</span>
+                    <h3>Prediction Output</h3>
+                    <p>
+                        The application displays the predicted
+                        class and corresponding probability scores.
+                    </p>
+                </div>
+
             </div>
-
-            <div class="process-step">
-                <span class="step-number">02</span>
-                <h3>Feature Extraction</h3>
-                <p>MFCC features are extracted from the recorded audio.</p>
-            </div>
-
-            <div class="process-step">
-                <span class="step-number">03</span>
-                <h3>CNN Analysis</h3>
-                <p>The CNN model analyses the extracted audio features.</p>
-            </div>
-
-            <div class="process-step">
-                <span class="step-number">04</span>
-                <h3>Classification</h3>
-                <p>The system classifies the input as Healthy or Infected.</p>
-            </div>
-
-            <div class="process-step">
-                <span class="step-number">05</span>
-                <h3>Prediction Results</h3>
-                <p>Classification probability scores are displayed.</p>
-            </div>
-
         </div>
     </section>
 
     <!-- TECHNOLOGIES -->
-    <section>
-        <h2>Technologies Used</h2>
+    <section id="technology">
+        <div class="container">
 
-        <div class="tech">
-            Python | TensorFlow | CNN | Librosa | FastAPI |
-            HTML | CSS | JavaScript | GitHub
+            <p class="section-label">06 / TECHNOLOGY STACK</p>
+
+            <h2>Technologies &amp; Tools</h2>
+
+            <p class="section-description">
+                The project combines Python-based audio processing,
+                deep learning and web technologies.
+            </p>
+
+            <div class="tech-grid">
+                <span>Python</span>
+                <span>TensorFlow</span>
+                <span>Convolutional Neural Networks</span>
+                <span>Librosa</span>
+                <span>MFCC</span>
+                <span>FastAPI</span>
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>GitHub</span>
+            </div>
+
         </div>
     </section>
 
     <!-- RESULTS -->
-    <section>
-        <h2>Results and Observations</h2>
+    <section class="section-alt">
+        <div class="container">
 
-        <p>
-            The system demonstrates respiratory anomaly classification
-            from recorded voice input. It displays probability confidence
-            levels and is designed to work best with clean microphone input
-            and minimal background noise.
-        </p>
+            <p class="section-label">07 / RESULTS &amp; OBSERVATIONS</p>
 
-        <p class="medical-note">
-            This prototype is intended exclusively for academic and
-            educational demonstration. Its predictions must not be
-            interpreted as medical diagnoses.
-        </p>
+            <h2>Model Output &amp; Observations</h2>
+
+            <p class="section-description">
+                The application demonstrates the CNN model's classification
+                workflow using recorded voice input. It displays the predicted
+                category and probability scores.
+            </p>
+
+            <div class="results-note">
+                <h3>Academic Demonstration Only</h3>
+                <p>
+                    This project is an experimental academic prototype.
+                    Its predictions are not clinically validated and must
+                    not be interpreted as medical diagnoses or used to
+                    make healthcare decisions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- EXPLORE PROJECT -->
+    <section class="explore-section">
+        <div class="container">
+
+            <p class="section-label">08 / EXPLORE THE PROJECT</p>
+
+            <h2>Explore the Respiratory AI Project</h2>
+
+            <p class="section-description">
+                Launch the interactive application or explore the
+                source code and project implementation.
+            </p>
+
+            <div class="hero-actions">
+                <a class="btn"
+                   href="https://harshitha-urss.github.io/respiratoryanomalies-detection/index_app.html"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Launch Live Application
+                </a>
+
+                <a class="btn btn-secondary"
+                   href="https://github.com/harshitha-urss/respiratoryanomalies-detection"
+                   target="_blank"
+                   rel="noopener noreferrer">
+                    Explore GitHub Repository
+                </a>
+            </div>
+
+        </div>
     </section>
 
     <!-- FOOTER -->
-    <footer>
-        <p>Developed by Harshitha M V | AI & ML Engineer</p>
+    <footer class="site-footer">
+        <div class="footer-content">
+
+            <h3 class="footer-brand">
+                Respiratory<span>AI</span>
+            </h3>
+
+            <p class="footer-author">
+                <strong>HARSHITHA M V</strong>
+            </p>
+
+            <p class="footer-project">
+                Final Year AI &amp; ML Research Project
+            </p>
+
+            <p class="footer-role">
+                AI Engineer | Generative AI | Machine Learning | Deep Learning
+            </p>
+
+            <a href="#top" class="back-to-top">Back to top</a>
+
+        </div>
     </footer>
 
     <script src="script.js"></script>
