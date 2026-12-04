@@ -756,3 +756,10 @@ section h2 {
         padding: 38px 18px;
     }
 }
+
+/* CENTRE LIVE APPLICATION BUTTON */
+
+#overview ~ .section-alt .container > .btn {
+    display: table;
+    margin: 25px auto 0;
+}
